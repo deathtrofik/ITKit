@@ -4,6 +4,8 @@ Handy tools and generators for everyday tasks in Wox 2.5.3 and later. The defaul
 
 Author: deathtrofik.
 
+![IT Kit in Wox](images/screenshot.png)
+
 ## Tools
 
 - **Formatters**: JSON, YAML, HTML, CSS, JavaScript, TypeScript and Markdown. JSON formatting preserves the original number and string tokens and duplicate object keys. The other formatters use Prettier.
